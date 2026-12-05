@@ -1001,7 +1001,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qteeconnector@1.0-impl \
     vendor.qti.hardware.sensorscalibrate@1.0-impl \
     vendor.qti.hardware.soter@1.0-impl \
-    vendor.qti.hardware.wifidisplaysession@1.0-impl \
     vendor.xiaomi.hardware.quickcamera@1.0-impl \
     vulkan.adreno \
     jcos_nq_client \
@@ -1222,7 +1221,6 @@ PRODUCT_PACKAGES += \
     libmisight \
     libmlipay \
     libmlipay@1.1 \
-    libmm-hdcpmgr \
     libmmcamera_bestats \
     libmmcamera_cac3 \
     libmmcamera_lscv35 \
